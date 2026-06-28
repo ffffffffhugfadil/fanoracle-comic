@@ -32,4 +32,8 @@ cargo odra build
 
 ## MCP Server
 
+## 🌐 Live Demo
+
+https://fanoracle.vercel.app
+
 See [fanoracle-mcp](https://github.com/ffffffffhugfadil/fanoracle-mcp) for the AI tools that interact with this contract.
