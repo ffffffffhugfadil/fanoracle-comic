@@ -1,0 +1,33 @@
+[package]
+name = "fanoracle_comic"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+odra = { version = "=2.7.0", default-features = false }
+getrandom = { version = "=0.2.17", features = ["custom"] }
+
+[dev-dependencies]
+odra-test = { version = "=2.7.0", default-features = false }
+
+[build-dependencies]
+odra-build = { version = "=2.7.0", default-features = false }
+
+[[bin]]
+name = "fanoracle_comic_build_contract"
+path = "bin/fanoracle_comic_build_contract.rs"
+test = false
+
+[[bin]]
+name = "fanoracle_comic_build_schema"
+path = "bin/fanoracle_comic_build_schema.rs"
+test = false
+
+[profile.release]
+codegen-units = 1
+lto = true
+opt-level = "z"
+panic = "abort"
